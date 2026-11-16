@@ -2,7 +2,6 @@ import sys
 import numpy as np
 import cv2
 import matplotlib.pyplot as plt
-from scipy.ndimage import gaussian_filter
 from skimage import filters
 
 kx = np.array([[-1, 0, 1],
@@ -58,18 +57,9 @@ print("magnitude diff vs skimage mirror:", np.abs(mag - sk_mirror).max())
 print("max magnitude:", mag.max())
 print("pixels above 255:", round(100 * (mag > 255).mean(), 1), "%")
 
-blurred = gaussian_filter(gray.astype(float), sigma=1.5)
-_, _, mag_blur = sobel(blurred)
-binary = (mag_blur > 0.2 * mag_blur.max()).astype(np.uint8) * 255
-
-cv2.imwrite("results/gray.png", gray)
 cv2.imwrite("results/sobel_ours.png", to_uint8(mag))
 cv2.imwrite("results/sobel_opencv.png", to_uint8(cv_mag))
 cv2.imwrite("results/sobel_skimage.png", to_uint8(sk_default))
-cv2.imwrite("results/sobel_gx.png", to_uint8(np.abs(gx)))
-cv2.imwrite("results/sobel_gy.png", to_uint8(np.abs(gy)))
-cv2.imwrite("results/sobel_blur.png", to_uint8(mag_blur))
-cv2.imwrite("results/sobel_blur_threshold.png", binary)
 
 titles = ["Original (gray)", "Ours", "OpenCV", "scikit-image"]
 images = [gray, to_uint8(mag), to_uint8(cv_mag), to_uint8(sk_default)]
