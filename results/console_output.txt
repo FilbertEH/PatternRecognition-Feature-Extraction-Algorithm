@@ -1,0 +1,10 @@
+image size: 3075 x 1884
+Gx diff vs OpenCV: 0.0
+Gy diff vs OpenCV: 1528.0
+Gy diff vs OpenCV (abs): 0.0
+magnitude diff vs OpenCV: 0.0
+magnitude diff vs skimage default: 330.0993827154757
+magnitude diff vs skimage default (inside): 1.1368683772161603e-13
+magnitude diff vs skimage mirror: 1.1368683772161603e-13
+max magnitude: 764.3166882909204
+pixels above 255: 2.9 %
