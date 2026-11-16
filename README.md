@@ -38,5 +38,5 @@ python sobel_from_scratch.py images/my_photo.jpg
 sobel_from_scratch.py   implementation + comparison
 requirements.txt
 images/my_photo.jpg     input photo
-results/                comparison.png, sobel_ours.png, sobel_opencv.png, sobel_skimage.png, console_output.txt
+results/                comparison.png, sobel_manual.png, sobel_opencv.png, sobel_skimage.png, console_output.txt
 ```
