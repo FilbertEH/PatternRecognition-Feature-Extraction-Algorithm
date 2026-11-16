@@ -57,11 +57,11 @@ print("magnitude diff vs skimage mirror:", np.abs(mag - sk_mirror).max())
 print("max magnitude:", mag.max())
 print("pixels above 255:", round(100 * (mag > 255).mean(), 1), "%")
 
-cv2.imwrite("results/sobel_ours.png", to_uint8(mag))
+cv2.imwrite("results/sobel_manual.png", to_uint8(mag))
 cv2.imwrite("results/sobel_opencv.png", to_uint8(cv_mag))
 cv2.imwrite("results/sobel_skimage.png", to_uint8(sk_default))
 
-titles = ["Original (gray)", "Ours", "OpenCV", "scikit-image"]
+titles = ["Original (gray)", "Manual", "OpenCV", "scikit-image"]
 images = [gray, to_uint8(mag), to_uint8(cv_mag), to_uint8(sk_default)]
 plt.figure(figsize=(16, 4))
 for n, (t, im) in enumerate(zip(titles, images)):
