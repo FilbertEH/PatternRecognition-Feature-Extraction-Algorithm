@@ -1,6 +1,6 @@
-# Sobel Edge Detection: From Scratch vs. Library
+# Pattern Recognition Assignment: Edge Detection
 
-Pattern Recognition Assignment: Edge Detection
+Sobel Edge Detection: From Scratch vs. Library
 
 ## Task
 Pick one algorithm from the lecture slides and implement it from scratch (basic modules such as
